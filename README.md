@@ -3,7 +3,7 @@
 ## 📘 Overview
 **Instant Concept Explainer** is an AI-powered educational app designed to help learners quickly understand complex topics. By typing in any concept, users receive clear explanations and simple examples that make learning easier and faster.
 
-🔗 **Live App:** [Instant Concept Explainer](https://vercel.com/netsamind-4823s-projects/v0-instant-concept-explainer)
+🔗 **Live App:** [Instant Concept Explainer](https://instant-explainer.vercel.app/)
 
 ## 🎯 Purpose
 The purpose of this app is to make education more accessible by providing instant, simplified explanations for any subject. It is especially useful for students who struggle with textbooks or need quick clarity during study sessions.
